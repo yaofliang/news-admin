@@ -1,0 +1,7 @@
+.git
+.tools
+.m2repo
+target
+data
+worker/node_modules
+worker/.wrangler

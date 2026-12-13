@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "news-admin-springboot",
+  "main": "worker/src/index.ts",
+  "compatibility_date": "2026-12-13",
+  "compatibility_flags": [],
+  "containers": [{"class_name":"NewsContainer","image":"./Dockerfile","max_instances":1,"instance_type":"basic"}],
+  "durable_objects": {"bindings":[{"name":"NEWS_CONTAINER","class_name":"NewsContainer"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["NewsContainer"]}],
+  "observability": {"enabled":true}
+}

@@ -1,0 +1,6 @@
+target/
+data/
+.m2repo/
+.tools/
+worker/node_modules/
+worker/.wrangler/
